@@ -1,0 +1,5 @@
+# X, Instagram and YouTube block automated link checkers (403 / 429 / protocol errors).
+# Their links are verified by hand; every other link is still checked.
+x\.com
+instagram\.com
+youtube\.com
